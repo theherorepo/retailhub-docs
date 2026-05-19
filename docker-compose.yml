@@ -1,0 +1,22 @@
+services:
+  docs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docusaurus-dev
+    ports:
+      - "3000:3000"
+    volumes:
+      # Monta todo el proyecto local en /app dentro del contenedor
+      - .:/app
+      # Volumen anónimo para aislar node_modules del host
+      # (evita conflictos entre binarios de distintas plataformas)
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+      # Habilita polling de archivos para que el watcher funcione
+      # correctamente en Docker Desktop (macOS / Windows)
+      - CHOKIDAR_USEPOLLING=true
+      - WATCHPACK_POLLING=true
+    stdin_open: true
+    tty: true
