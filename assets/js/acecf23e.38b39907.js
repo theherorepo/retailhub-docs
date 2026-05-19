@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmi_sitio=self.webpackChunkmi_sitio||[]).push([["3220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/retailhub-docs/blog","blogTitle":"Blog","authorsListPath":"/retailhub-docs/blog/authors"}')}}]);

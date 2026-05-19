@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmi_sitio=self.webpackChunkmi_sitio||[]).push([["7375"],{6181(e){e.exports=JSON.parse('{"metadata":{"permalink":"/retailhub-docs/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
